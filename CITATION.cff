@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or the derived tables, please cite it as below."
+title: "Fuzzy DEMATEL reanalysis: computation routes, leave-one-expert-out and expert data-quality diagnostics on thirteen published datasets"
+authors:
+  - family-names: "Çakır"
+    given-names: "Mehmet"
+    orcid: "https://orcid.org/0000-0003-0533-7860"
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/kopernikolatesla/fuzzy-dematel-reanalysis"
+keywords: [fuzzy DEMATEL, multi-criteria decision making, robustness, data quality, reproducibility]
