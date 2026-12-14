@@ -1,0 +1,141 @@
+{
+ "n_datasets": 13,
+ "n_criteria": 171,
+ "n_expert_level_datasets": 9,
+ "n_experts": 93,
+ "n_criteria_expert_level": 122,
+ "route_flagged": 12,
+ "route_flagged_P5_only": 9,
+ "datasets_without_flags": 6,
+ "min_rank_rho": 0.943,
+ "top3_same_datasets": 11,
+ "flagged_rel_scaled_median": 0.014715599132476718,
+ "flagged_rel_scaled_max": 0.09061352373438367,
+ "unflagged_rel_scaled_median": 0.3045136962010852,
+ "crosstab": {
+  "0": {
+   "P1/P3/P4": 0,
+   "P5 only": 0,
+   "none": 78
+  },
+  "1": {
+   "P1/P3/P4": 2,
+   "P5 only": 7,
+   "none": 35
+  }
+ },
+ "precision": 1.0,
+ "recall": 0.20454545454545456,
+ "mean_loo_flagged": 0.4259259259259259,
+ "mean_loo_unflagged": 0.0804677623261694,
+ "share_loo_below_005": 0.9090909090909091,
+ "n_below_005": 11,
+ "share_loo_above_005": 0.3063063063063063,
+ "auc": 0.7674825174825175,
+ "diagnostic_flags": {
+  "experts": [
+   [
+    "D5",
+    3
+   ],
+   [
+    "D7",
+    2
+   ],
+   [
+    "D7",
+    6
+   ],
+   [
+    "D7",
+    8
+   ],
+   [
+    "D9",
+    1
+   ],
+   [
+    "D9",
+    2
+   ],
+   [
+    "D9",
+    4
+   ],
+   [
+    "D9",
+    9
+   ],
+   [
+    "D9",
+    11
+   ],
+   [
+    "D9",
+    12
+   ],
+   [
+    "D9",
+    13
+   ],
+   [
+    "D9",
+    14
+   ],
+   [
+    "D9",
+    17
+   ],
+   [
+    "D9",
+    18
+   ],
+   [
+    "D9",
+    20
+   ]
+  ],
+  "pairs": [
+   [
+    "D1",
+    4,
+    7
+   ],
+   [
+    "D6",
+    2,
+    7
+   ]
+  ],
+  "chains": [
+   {
+    "dataset": "D8",
+    "pairs": [
+     "E1-E2",
+     "E2-E3",
+     "E3-E4",
+     "E4-E5",
+     "E5-E6",
+     "E6-E7"
+    ]
+   }
+  ]
+ },
+ "tyre_validation": {
+  "B8": 6,
+  "B14": 3,
+  "others": 0,
+  "matches_authors": true,
+  "cause_group": [
+   "B1",
+   "B2",
+   "B4",
+   "B5",
+   "B6",
+   "B7",
+   "B9",
+   "B10",
+   "B11"
+  ]
+ }
+}

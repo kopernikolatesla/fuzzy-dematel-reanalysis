@@ -1,0 +1,14 @@
+dataset,name,K,n,n_P1,n_P2,n_P3,n_P4,n_P5,route_flagged,loo_sensitive,min_rank_rho,top3_same
+D1,FMCG geopolitical risk,7,20,0,0,0,0,4,4,19.0,0.995,True
+D2,Textile waste pathways,12,15,0,0,0,0,1,1,1.0,0.996,True
+D3,Strategy map,4,11,0,0,0,0,0,0,0.0,0.982,True
+D4,Unicamp dissertation,0,8,0,0,0,0,0,0,,1.0,True
+D5,BSC continuous improvement,3,19,1,0,1,1,1,1,15.0,0.995,True
+D6,Emergency information carriers,10,15,0,0,0,0,0,0,5.0,0.993,True
+D7,Low-carbon manufacturing,14,8,1,0,1,0,0,1,1.0,0.952,True
+D8,Service quality (11 experts),11,6,0,0,0,0,0,0,0.0,1.0,True
+D9,Ecotourism dimensions,20,6,0,0,0,0,0,0,1.0,0.943,True
+D10,Tyre waste barriers,12,22,0,0,0,0,2,2,2.0,0.999,True
+D11,Boiler operation barriers,0,13,0,0,0,0,0,0,,0.978,False
+D12,Cognitive anchors,0,12,1,0,1,1,0,1,,0.972,True
+D13,AI-human collaboration barriers,0,16,0,0,0,0,2,2,,0.985,False
