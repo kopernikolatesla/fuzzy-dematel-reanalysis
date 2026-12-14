@@ -1,0 +1,9 @@
+{
+  "title": "Fuzzy DEMATEL reanalysis: computation routes, leave-one-expert-out and expert data-quality diagnostics on thirteen published datasets",
+  "upload_type": "software",
+  "description": "<p>Code and derived tables for a reanalysis of thirteen openly published fuzzy DEMATEL datasets (171 criteria; nine with expert-level matrices from 93 experts). The code computes six computation routes, a leave-one-expert-out check and six expert data-quality diagnostics, and reproduces every number, table and the figure of the accompanying paper.</p><p>The input matrices extracted from the original records are included with attribution under their original licences (see README and data/datasets.json). One input (D4) is CC BY-NC 4.0.</p>",
+  "creators": [{"name": "Çakır, Mehmet", "orcid": "0000-0003-0533-7860"}],
+  "license": "mit",
+  "keywords": ["fuzzy DEMATEL", "multi-criteria decision making", "robustness", "data quality", "reproducibility", "group decision"],
+  "access_right": "open"
+}
