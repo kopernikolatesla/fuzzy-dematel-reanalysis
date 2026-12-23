@@ -5,8 +5,8 @@ authors:
   - family-names: "Çakır"
     given-names: "Mehmet"
     orcid: "https://orcid.org/0000-0003-0533-7860"
-version: 1.0.0
-date-released: 2026-12-14
+version: 1.1.0
+date-released: 2026-12-23
 license: MIT
 repository-code: "https://github.com/kopernikolatesla/fuzzy-dematel-reanalysis"
 keywords: [fuzzy DEMATEL, multi-criteria decision making, robustness, data quality, reproducibility]

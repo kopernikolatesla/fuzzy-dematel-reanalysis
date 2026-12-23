@@ -7,12 +7,14 @@ Main results (all reproduced by `src/analysis.py`):
 - The route changed the cause/effect group of 12 of 171 criteria, all with a relation score near zero (median 1.5% of the largest in the dataset).
 - In the nine datasets with expert-level data, all 9 route-flagged criteria were also sensitive to leave-one-expert-out.
 - Diagnostics found a mirror (reversed-orientation) pair, low engagement, straight-lining, near-duplicate and chained responses. Correcting one expert changed up to 11 criteria, against at most 4 for any route.
+- (v1.1.0) Moving each diagnostic threshold one step up or down left the mirror pair, the low-engagement and the straight-lining expert flagged in every variant. In dataset D1 the scaled relation scores move within a band of 0.11 on average across routes, against 0.58 when expert E7 is transposed (`src/robustness.py`).
 
 ## Run
 
 ```
 pip install -r requirements.txt
 python src/analysis.py
+python src/robustness.py
 ```
 
 The run takes under a minute and writes to `results/`:
@@ -26,6 +28,8 @@ The run takes under a minute and writes to `results/`:
 | `expert_effects.csv` | effect of correcting or removing diagnosed experts |
 | `summary.json` | all pooled statistics quoted in the paper, plus the validation against the authors' own results for D10 |
 | `Figure1.png` | Figure 1 of the paper |
+| `threshold_sensitivity.csv` | (v1.1.0) diagnostics with each threshold moved one step down and up |
+| `figure2_data.csv`, `Figure2.png` | (v1.1.0) dataset D1: scaled relation scores over routes P0–P5, with E7 transposed and with E4 and E7 removed |
 
 ## Code
 
@@ -34,6 +38,7 @@ The run takes under a minute and writes to `results/`:
 | `src/routes.py` | the six computation routes P0–P5 |
 | `src/load.py` | reads the thirteen datasets from `data/` |
 | `src/analysis.py` | pooled analysis, diagnostics, expert effects, validation, figure |
+| `src/robustness.py` | (v1.1.0) threshold sensitivity of the diagnostics and Figure 2 |
 
 ## Data
 
